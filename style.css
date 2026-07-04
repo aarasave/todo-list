@@ -1,7 +1,6 @@
-/* Google Font */
+
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
 
-/* Reset */
 *{
     margin:0;
     padding:0;
@@ -9,7 +8,6 @@
     font-family:"Poppins",sans-serif;
 }
 
-/* Body */
 body{
     min-height:100vh;
     display:flex;
@@ -19,7 +17,6 @@ body{
     padding:20px;
 }
 
-/* Main Container */
 .container{
     width:420px;
     background:rgba(255,255,255,0.15);
@@ -29,7 +26,6 @@ body{
     box-shadow:0 15px 35px rgba(0,0,0,.25);
 }
 
-/* Heading */
 h1{
     color:white;
     text-align:center;
@@ -43,7 +39,6 @@ p{
     margin-bottom:25px;
 }
 
-/* Input Area */
 .input-box{
     display:flex;
     gap:20px;
@@ -65,7 +60,6 @@ p{
     transform:scale(1.02);
 }
 
-/* Add Button */
 #add-btn{
     padding:14px 20px;
     border:none;
@@ -83,12 +77,10 @@ p{
     transform:translateY(-2px);
 }
 
-/* Todo List */
 #todo-list{
     list-style:none;
 }
 
-/* Todo Item */
 #todo-list li{
     display:flex;
     align-items:center;
@@ -101,13 +93,11 @@ p{
     animation:slide .35s ease;
 }
 
-/* Checkbox */
 #todo-list input[type="checkbox"]{
     transform:scale(1.2);
     accent-color:#00C9A7;
 }
 
-/* Todo Text */
 #todo-list span{
     flex:1;
     font-size:16px;
@@ -115,13 +105,11 @@ p{
     word-break:break-word;
 }
 
-/* Completed Todo */
 #todo-list input[type="checkbox"]:checked + span{
     text-decoration:line-through;
     color:#888;
 }
 
-/* Delete Button */
 #todo-list button{
     background:#FF5A5F;
     color:white;
@@ -137,7 +125,6 @@ p{
     transform:scale(1.05);
 }
 
-/* Animation */
 @keyframes slide{
     from{
         opacity:0;
@@ -149,7 +136,6 @@ p{
     }
 }
 
-/* Mobile */
 @media(max-width:480px){
 
     .container{
